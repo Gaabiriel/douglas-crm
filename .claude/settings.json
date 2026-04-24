@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"*)",
+      "Bash(node --check *)",
+      "Bash(node \"C:/Users/Gabriel/Desktop/Jobs/GDEmpresa/DouglasCRM/*)",
+      "Bash(node \"c:/Users/Gabriel/Desktop/Jobs/GDEmpresa/DouglasCRM/*)"
+    ]
+  }
+}
